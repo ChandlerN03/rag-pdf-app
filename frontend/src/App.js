@@ -38,7 +38,7 @@ function App() {
         ...messages,
         {
           type: "system",
-          content: `📄 PDF uploaded successfully: ${file.name}`,
+          content: `PDF uploaded successfully: ${file.name}`,
           timestamp: new Date().toLocaleTimeString(),
         },
       ]);
@@ -47,7 +47,7 @@ function App() {
         ...messages,
         {
           type: "system",
-          content: "❌ Error uploading PDF. Please try again.",
+          content: "Error uploading PDF. Please try again.",
           timestamp: new Date().toLocaleTimeString(),
         },
       ]);
@@ -64,7 +64,7 @@ function App() {
         ...messages,
         {
           type: "system",
-          content: "⚠️ Please upload a PDF document first before asking questions.",
+          content: "Please upload a PDF document first before asking questions.",
           timestamp: new Date().toLocaleTimeString(),
         },
       ]);
@@ -101,7 +101,7 @@ function App() {
     } catch (error) {
       const errorMessage = {
         type: "system",
-        content: "❌ Error getting response. Please try again.",
+        content: "Error getting response. Please try again.",
         timestamp: new Date().toLocaleTimeString(),
       };
       setMessages((prev) => [...prev, errorMessage]);
@@ -125,7 +125,7 @@ function App() {
     <div className="app-container">
       <div className="sidebar">
         <div className="sidebar-header">
-          <h1 className="app-title">📚 IntelBot</h1>
+          <h1 className="app-title">DocuMind</h1>
           <p className="app-subtitle">RAG on PDF</p>
         </div>
         
